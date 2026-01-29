@@ -5,9 +5,16 @@ NexSite CMS Wiki
 
 NexSite CMS is een modulair, meertalig en database-gedreven content management systeem dat ontworpen is voor ontwikkelaars die maximale controle en uitbreidbaarheid zoeken. Het platform is lichtgewicht, open-source en gebouwd met een duidelijke scheiding tussen frontend en backend, zodat het eenvoudig te integreren is in uiteenlopende projecten.
 
+<img src="https://github.com/user-attachments/assets/dc296fa8-6f1f-4643-8a20-f15bcab53089"
+     alt="NexSite CMS Logo"
+     width="150"
+     align="left"
+     style="margin-right:15px;" />
 🔹 Naamgeving: Waarom "NexSite CMS"
 
-De naam "NexSite CMS" is zorgvuldig gekozen om de kern van het project te weerspiegelen:
+De naam "NexSite CMS" is zorgvuldig gekozen om de kern van het pr
+``
+oject te weerspiegelen:
 
 Nex staat voor "Next-generation" — een moderne, modulaire benadering van CMS-architectuur.
 

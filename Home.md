@@ -1,4 +1,4 @@
-Welcome to the nexsite-cms wiki!
+Welcome to the Fritsion-cms wiki!
 Fritsion CMS Wiki
 
 🔹 Introductie
@@ -10,13 +10,9 @@ Fritsion CMS is een modulair, meertalig en database-gedreven content management 
      width="150"
      align="left"
      style="margin-right:15px;" />
-🔹 Naamgeving: Waarom "NexSite CMS"
+🔹 Naamgeving: Waarom "Fritsion CMS"
 
-De naam "Fritsion CMS" is zorgvuldig gekozen om de kern van het pr
-``
-oject te weerspiegelen:
-
-Nex staat voor "Next-generation" — een moderne, modulaire benadering van CMS-architectuur.
+De naam "Fritsion CMS" is zorgvuldig gekozen om de kern van het project te weerspiegelen:
 
 Site verwijst naar het feit dat het systeem gericht is op het bouwen en beheren van websites.
 
@@ -28,7 +24,7 @@ De naam is kort, internationaal bruikbaar, technisch en professioneel. Ze sluit 
 
 
 
-Het NexSite-logo is ontworpen met modulariteit en structuur als uitgangspunt:
+Het Fritsion-logo is ontworpen met modulariteit en structuur als uitgangspunt:
 
 Vorm
 
@@ -112,4 +108,4 @@ optioneel: configuratie en routes
 
 🔜 Installatiewizard
 
-Deze wiki wordt continu aangevuld naarmate NexSite CMS groeit.
+Deze wiki wordt continu aangevuld naarmate Fritsion CMS groeit.
